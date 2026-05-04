@@ -1,0 +1,39 @@
+# Visual Studio
+.vs/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+# Build artefacts
+bin/
+obj/
+
+# Rider
+.idea/
+
+# NuGet
+packages/
+*.nupkg
+
+# Mac
+.DS_Store
+
+# Visual Studio Code
+.vscode/
+
+# Crash reports
+*.stackdump
+
+# Others
+*.db
+
+# MAUI/Android
+**/obj/**
+**/bin/**
+
+# Ignore user secrets
+secrets.json
+
+# Local publish
+publish/

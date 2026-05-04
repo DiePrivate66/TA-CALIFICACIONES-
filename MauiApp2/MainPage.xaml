@@ -1,0 +1,40 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="MauiApp2.MainPage"
+             Title="Sistema de Calificaciones">
+
+    <ScrollView>
+        <VerticalStackLayout Padding="20" Spacing="12">
+            <Label Text="Instituto Sudamericano - Sistema de Calificaciones" FontAttributes="Bold" HorizontalOptions="Center" />
+
+            <Label Text="Nombre Estudiante" />
+            <Picker x:Name="StudentPicker" Title="Seleccionar estudiante" />
+
+            <Label Text="Nota Seguimiento 1 (0-10) - peso 0.3" />
+            <Entry x:Name="Seguimiento1Entry" Keyboard="Numeric" Placeholder="Ej: 8.5" />
+
+            <Label Text="Examen 1 (0-10) - peso 0.2" />
+            <Entry x:Name="Examen1Entry" Keyboard="Numeric" Placeholder="Ej: 7" />
+
+            <Label x:Name="Parcial1Label" Text="Nota Parcial 1: -" BackgroundColor="#FFF59D" TextColor="#000" Padding="6" />
+
+            <Label Text="Nota Seguimiento 2 (0-10) - peso 0.3" />
+            <Entry x:Name="Seguimiento2Entry" Keyboard="Numeric" Placeholder="Ej: 9" />
+
+            <Label Text="Examen 2 (0-10) - peso 0.2" />
+            <Entry x:Name="Examen2Entry" Keyboard="Numeric" Placeholder="Ej: 6" />
+
+            <Label x:Name="Parcial2Label" Text="Nota Parcial 2: -" BackgroundColor="#FFF59D" TextColor="#000" Padding="6" />
+
+            <Label Text="Fecha" />
+            <DatePicker x:Name="FechaPicker" Format="dd/MM/yyyy" />
+
+            <Button x:Name="CalculateBtn" Text="CALCULAR NOTAS DEL ESTUDIANTE" Clicked="OnCalculateClicked" BackgroundColor="#1565C0" TextColor="White" FontAttributes="Bold" />
+
+            <Label x:Name="FinalLabel" Text="Nota Final: -" BackgroundColor="#C8E6C9" TextColor="#000" Padding="6" />
+            <Label x:Name="EstadoLabel" Text="Estado: -" FontAttributes="Bold" BackgroundColor="#BBDEFB" Padding="6" />
+        </VerticalStackLayout>
+    </ScrollView>
+
+</ContentPage>
